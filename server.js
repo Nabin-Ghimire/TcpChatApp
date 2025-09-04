@@ -40,7 +40,7 @@
 
 
 
-//Optimized Code for errro Handlng and Not sending message to the sender again.
+//Optimized Code for error Handling and Not sending message to the sender.
 
 import net from "node:net";
 

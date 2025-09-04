@@ -1,1 +1,1 @@
-This small ChatApp service purely based on TCP protocol(node:net). This worked very fine while hosting in Amazon EC2 instance(ubuntu).
+This small ChatApp is service purely based on TCP protocol(node:net). This worked very fine while hosting in Amazon EC2 instance(ubuntu) as well.
